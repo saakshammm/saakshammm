@@ -1,7 +1,5 @@
 # hey, i'm saksham.
 
-i build stuff
-
 ### what i actually do
 
 i train models from scratch, wire up LLM APIs, build backends, 
