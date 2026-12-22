@@ -1,49 +1,48 @@
 # hey, i'm saksham.
 
-curious by nature, a developer by choice, always learning.
+I like to understand how things work, why they work that way and to build things that could work better.
 
-### what i actually do
+### what i do
 
-I train models from scratch, play around with machine learning, build backends and turn ideas into actual products.
+I'm into machine learning, deep learning and backend engineering. From training neural nets from scratch right through to building full applications, I like to take things from the prototype stage and actually build them.
 
-I think technology should be about solving real problems, treating people with respect and being accessible to all.
-
----
-
-### what i'm building
-
-**[NADI](https://github.com/saakshammm/nadi)** is a river pollution research platform that brings together satellite imagery, deep learning, geospatial intelligence and government monitoring data. Its aim is to make environmental information more accessible.
-
-**[AQUASAFE](https://github.com/saakshammm/aquasafe)** is a water quality research platform that's looking at the use of machine learning and environmental data to predict E. coli levels at the 24 monitoring sites in Wellington, New Zealand.
-
-Both are under active development with scientific integrity, privacy, security and accessibility at their heart.
+I think technology should be able to solve real problems without in any way compromising on privacy, accessibility or human dignity.
 
 ---
 
-### what i've built
+### current research & development
 
-**Emotion-Detection** — (custom CNN) 35k+ images. Trained from scratch, no pretrained backbone.
+* [NADI](https://github.com/saakshammm/nadi) is a river pollution intelligence platform that brings together satellite imagery, geospatial analysis, machine learning and government monitoring data to provide a much better understanding of freshwater pollution and to make environmental information accessible to the public.
 
-[**broreadtheterms**](https://saakshammm-broreadtheterms.hf.space/) — feeds your T&Cs to an LLM and tells you how cooked you are. 0–100 danger score.
+* [AQUASAFE](https://github.com/saakshammm/aquasafe) is an environmental research project looking at the application of machine learning to predict E. coli levels at 24 of the water quality monitoring sites in Wellington, New Zealand.
 
-[**Morbus**](https://morbus-7gvq.onrender.com/) connects to your Spotify. It knows your taste and talks to you about it.
-
-[**cooked**](https://cooked-lf32.onrender.com/) — analyses your WhatsApp chat and roasts your entire personality.
-
-**Jarvis-AI** — (voice controlled desktop assistant, powered by Zephyr-7B).
-
-[**Movie Recommender**](https://saakshammm-movie-rec-sys.hf.space) — movie recommender system built during my internship at ElevateLabs.
+Both projects are actively being developed with a strong focus on scientific rigour, reproducibility, transparency and responsible engineering.
 
 ---
 
-### what i'm doing right now
+### things i've built
 
-Graduated in Computer Applications (specialising in AI).
-
-learning more, questioning more and building better.
+- Emotion-Detection: a custom Convnet trained from scratch on 35,000+ images. No pretrained backbone.
+- [broreadtheterms](https://saakshammm-broreadtheterms.hf.space/) — Because no-one actually reads the terms and conditions. An LLM powered analyser that will tell you what you're agreeing to and how cooked you might be.
+- [Morbus](https://morbus-7gvq.onrender.com/) — An AI that knows all about your Spotify listening habits and will talk to you about your music.
+- [cooked](https://cooked-lf32.onrender.com/) - Takes a look at your WhatsApp conversations and gives you a personality roast. Proceed with caution.
+- Jarvis-AI: a voice controlled desktop assistant based on Zephyr-7B.
+- [Movie Recommender](https://saakshammm-movie-rec-sys.hf.space) — Movie recommender system developed during my internship at ElevateLabs.
 
 ---
 
-### find me
+### a little about me
+
+Computer Applications graduate (specialized in AI).
+
+More interested in getting to the bottom of things than in knowing a bit about everything.
+
+Still learning. Still building.
+
+PS: I also love gaming :P
+
+---
+
+### elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/saakshammm/) · [Portfolio](https://saakshammm.github.io/portfolio/)
